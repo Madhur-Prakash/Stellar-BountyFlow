@@ -28,7 +28,7 @@ DEFAULT_MIN_AVAILABLE=10
 # ...or when at least this percentage of the seeded bounties have expired.
 DEFAULT_EXPIRED_PERCENT=70
 # 1 = take a database backup before deleting anything, 0 = skip it.
-DEFAULT_BACKUP=1
+DEFAULT_BACKUP=0
 # How many days of this script's backups to keep.
 DEFAULT_BACKUP_RETENTION_DAYS=14
 # Python of the backend virtualenv (run `which python` with the venv active). Empty = backend/.venv.
