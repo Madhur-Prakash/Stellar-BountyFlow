@@ -25,8 +25,9 @@ idempotently.
 Topics (3 partitions each) and their DLQs are created by `infra/kafka/create-topics.sh`. Auto-creation is disabled.
 The message key is the aggregate ID, which preserves per-aggregate ordering within a partition.
 When running the script on the host, it uses `docker exec` to run Kafka's CLI in the `kafka` container if that
-CLI is not installed locally; set `KAFKA_CONTAINER` if your container has a different name. With Docker Compose,
-you can also run `docker compose up kafka-init` from the repository root.
+CLI is not installed locally; set `KAFKA_CONTAINER` if your container has a different name. If
+`KAFKA_TOPIC_PREFIX` is not exported, the script uses its non-empty value from the repository-root `.env`, or
+defaults to `bountyflow.`. With Docker Compose, you can also run `docker compose up kafka-init` from the repository root.
 
 ## Envelope
 
